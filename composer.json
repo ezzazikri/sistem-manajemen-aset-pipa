@@ -1,0 +1,7 @@
+{
+    "require": {
+        "endroid/qr-code": "^5.1",
+        "chillerlan/php-qrcode": "^5.0",
+        "ashus/phpqrcode": "^1.0"
+    }
+}

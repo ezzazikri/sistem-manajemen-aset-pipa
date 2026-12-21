@@ -1,0 +1,9 @@
+vendor/
+.env
+uploads/*
+!uploads/**/.gitkeep
+assets/uploads/*
+!assets/uploads/**/.gitkeep
+libraries/phpqrcode/cache/*
+!libraries/phpqrcode/cache/.gitkeep
+*.log
